@@ -50,7 +50,8 @@ There are only two available <type>: feature and internal. Feature is a change s
 
 **Example**
 
-feature/id-10/analysis-prints-wrong-analysis
-internal/id-100/requirement-diagram
+	feature/id-10/analysis-prints-wrong-analysis
+	internal/id-100/requirement-diagram
+
 
 
